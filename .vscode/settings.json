@@ -1,6 +1,6 @@
 {
     "sonarlint.connectedMode.project": {
-        "connectionId": "http-localhost-9000",
+        "connectionId": "http-52-71-232-133-9000-",
         "projectKey": "tripNinja-be"
     }
 }

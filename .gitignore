@@ -219,3 +219,6 @@ __marimo__/
 
 
 .vscode/settings.json
+
+.vscode/*
+.vscode
